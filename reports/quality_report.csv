@@ -1,0 +1,5 @@
+Metric,Before Cleaning (%),After Cleaning (%),Change (percentage points)
+Completeness,95.0,87.04,-7.96
+Uniqueness,90.0,100.0,10.0
+Validity,86.84,100.0,13.16
+Overall Quality,90.61,95.68,5.06

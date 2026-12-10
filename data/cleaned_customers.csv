@@ -1,0 +1,10 @@
+customer_id,name,age,email,city,salary,review_status
+101,Rahul,25.0,rahul@gmail.com,Bangalore,45000.0,Complete
+102,Priya,,priya@gmail.com,Mumbai,50000.0,Needs Review
+103,Arun,,,Mangalore,35000.0,Needs Review
+104,Sneha,28.0,sneha@gmail.com,Bangalore,55000.0,Complete
+105,Kiran,30.0,,Udupi,60000.0,Needs Review
+106,Anjali,,anjali@gmail.com,Mysore,48000.0,Needs Review
+107,,26.0,kumar@gmail.com,Chennai,40000.0,Needs Review
+108,Ravi,32.0,ravi@gmail.com,Delhi,,Needs Review
+109,Meena,24.0,meena@gmail.com,Mumbai,42000.0,Complete
